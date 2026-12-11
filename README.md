@@ -2,9 +2,9 @@
 **Senior Software Developer** | [Linkedin](https://uk.linkedin.com/in/burhan-b-074793183)
 
 ## Professional Summary
-Backend engineer with 5+ years' experience across UK government regulation (Companies House) and Indian life insurance (HDFC Life). My core stack is Java/Spring Boot and Node.js, with Oracle, MongoDB, PostgreSQL, Kafka and AWS.
+Senior backend engineer with 5+ years' experience delivering high-impact, regulated systems in UK government (Companies House) and Indian life insurance (HDFC Life). My core stack is Java/Spring Boot and Node.js, with Oracle, MongoDB, PostgreSQL, Kafka and AWS.
 
-At Companies House I work across a large, long-lived Oracle/Java platform (CHIPS) and the newer cloud microservice estate. I deliver legislative and regulatory change end to end: discovery spikes, design, multi-repository implementation, database patches, test automation, pipelines and environment configuration. At HDFC Life I progressed from graduate trainee to senior engineer in two years, leading the backend of a customer-facing payout journey and building shared platform services. I have mentored engineers, presented to non-technical stakeholders, and I am looking to step into a technical lead role.
+At Companies House I own legislative and regulatory change end to end, from discovery and design through multi-repository delivery, pipelines and release. My compliance and enforcement work has contributed to over 500,000 companies being removed from the register and to prosecutions of companies and directors. I also bootstrap new cloud services, lead spikes that turn ambiguity into plans, upgrade platforms (Spring Boot 4), and harden security across 10+ services. At HDFC Life I progressed from graduate trainee to senior engineer in two years, leading a payout journey that cut processing time from 2 days to 15 minutes. I mentor engineers, present to non-technical stakeholders, and am seeking a technical lead or senior engineer role with architecture ownership.
 
 ## Technical Skills
 
